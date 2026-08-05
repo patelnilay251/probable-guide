@@ -72,11 +72,26 @@ colour-histogram distance fixed it, and gave a *plateau* — thresholds 0.25 thr
 0.30 all yield 41 shots, where frame difference slid monotonically from 68 shots
 to 17 with no stable region. See `diagnostics/shotdetect-*.jpg`.
 
-**Animation cadence falls out of the same pass.** 69.5% of frames are held 1
-frame (24 fps), 27.1% held 2 (12 fps), 3.4% held 3 or more. Mean hold 1.71 frames
-→ **14.0 fps effective**. This is a lower bound: a frame only counts as held if
-*everything* in it is held, so a 24 fps background behind a character on twos is
-missed.
+**Animation cadence, recovered from the spectrum.** A drawing held for k frames
+makes the difference signal periodic at fps/k, so the cadence is a peak in the
+Fourier transform — 11.99 Hz for twos, 7.99 for threes. Per shot, the separation
+is stark: on-twos shots show a peak 20x the spectral median with an alternation
+index of 0.78–0.98, on-ones shots sit at 0.9–5.9x and 0.01–0.19.
+
+**63% of the runtime is on twos** — 24 of 41 shots, 1287 of 2036 frames.
+Runtime-weighted rate **16.4 fps**. See
+`diagnostics/cadence-fourier-figure.png`.
+
+Two earlier attempts were wrong and the reasons are worth recording. A whole-clip
+FFT finds nothing: cuts are impulses that smear energy across the spectrum, and
+the low-frequency cut rhythm at 0.06–0.13 Hz dominates. And a **fixed epsilon on
+the difference signal cannot detect held frames at all** — lossy encoding leaves a
+residue whose size scales with scene complexity, so in shot 4 the residue is
+0.011–0.020 against a threshold of 0.004 and the shot read as on-ones while its
+diffs plainly alternate 90, 18, 78, 20, 78, 14. That method errs in both
+directions, also calling tiny real motion "held" in quiet shots, and its aggregate
+of **13.99 fps was too low**. The spectral estimator is relative, so the noise
+floor cancels.
 
 **Face detection measured honestly.** Haar cascades appeared to fire on 80% of
 panels at full resolution — those were false positives on background texture. At
