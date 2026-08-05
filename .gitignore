@@ -1,0 +1,15 @@
+# source media and intermediates — never commit the film
+*.mkv
+*.mp4
+*.raw
+*.sup
+_grab.png
+_f.png
+_tiles*/
+_fig*/
+_faces/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+*.tsbuildinfo

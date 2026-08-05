@@ -1,0 +1,650 @@
+[
+ {
+  "panel": 0,
+  "page": 1,
+  "tier": 1,
+  "shot_start_s": 0.0,
+  "shot_duration_s": 1.126,
+  "key_frame": 8,
+  "aspect": 1.45,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "I shouldn't have ever come to see you."
+   }
+  ]
+ },
+ {
+  "panel": 1,
+  "page": 1,
+  "tier": 1,
+  "shot_start_s": 1.126,
+  "shot_duration_s": 2.878,
+  "key_frame": 35,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Dang."
+   }
+  ]
+ },
+ {
+  "panel": 2,
+  "page": 1,
+  "tier": 2,
+  "shot_start_s": 4.004,
+  "shot_duration_s": 1.043,
+  "key_frame": 113,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 3,
+  "page": 1,
+  "tier": 2,
+  "shot_start_s": 5.047,
+  "shot_duration_s": 1.084,
+  "key_frame": 124,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 4,
+  "page": 1,
+  "tier": 2,
+  "shot_start_s": 6.131,
+  "shot_duration_s": 2.92,
+  "key_frame": 208,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 5,
+  "page": 1,
+  "tier": 3,
+  "shot_start_s": 9.051,
+  "shot_duration_s": 2.711,
+  "key_frame": 274,
+  "aspect": 2.1,
+  "lines": []
+ },
+ {
+  "panel": 6,
+  "page": 1,
+  "tier": 3,
+  "shot_start_s": 11.762,
+  "shot_duration_s": 1.71,
+  "key_frame": 294,
+  "aspect": 1.45,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": "PAVITR",
+    "text": "Hey, who's the new guy?"
+   }
+  ]
+ },
+ {
+  "panel": 7,
+  "page": 1,
+  "tier": 4,
+  "shot_start_s": 13.472,
+  "shot_duration_s": 2.669,
+  "key_frame": 330,
+  "aspect": 2.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Hey, Pav. He's Miles and he wasn't invited."
+   }
+  ]
+ },
+ {
+  "panel": 8,
+  "page": 1,
+  "tier": 5,
+  "shot_start_s": 16.141,
+  "shot_duration_s": 0.5,
+  "key_frame": 394,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 9,
+  "page": 1,
+  "tier": 5,
+  "shot_start_s": 16.642,
+  "shot_duration_s": 2.169,
+  "key_frame": 434,
+  "aspect": 1.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": "PAVITR",
+    "text": "Oh! You weren't invited and you came anyway?"
+   }
+  ]
+ },
+ {
+  "panel": 10,
+  "page": 1,
+  "tier": 5,
+  "shot_start_s": 18.81,
+  "shot_duration_s": 1.126,
+  "key_frame": 469,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 11,
+  "page": 2,
+  "tier": 1,
+  "shot_start_s": 19.937,
+  "shot_duration_s": 1.001,
+  "key_frame": 484,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Right?"
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "New guy must be in love with you."
+   }
+  ]
+ },
+ {
+  "panel": 12,
+  "page": 2,
+  "tier": 1,
+  "shot_start_s": 20.938,
+  "shot_duration_s": 1.168,
+  "key_frame": 505,
+  "aspect": 1.45,
+  "lines": []
+ },
+ {
+  "panel": 13,
+  "page": 2,
+  "tier": 2,
+  "shot_start_s": 22.105,
+  "shot_duration_s": 0.876,
+  "key_frame": 536,
+  "aspect": 1.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": "GWEN",
+    "text": "Okay, whoa."
+   },
+   {
+    "kind": "speech",
+    "speaker": "MILES",
+    "text": "No."
+   }
+  ]
+ },
+ {
+  "panel": 14,
+  "page": 2,
+  "tier": 2,
+  "shot_start_s": 22.981,
+  "shot_duration_s": 1.293,
+  "key_frame": 560,
+  "aspect": 1.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "I'm not."
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "I'm very good at reading people."
+   }
+  ]
+ },
+ {
+  "panel": 15,
+  "page": 2,
+  "tier": 2,
+  "shot_start_s": 24.274,
+  "shot_duration_s": 1.001,
+  "key_frame": 588,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 16,
+  "page": 2,
+  "tier": 3,
+  "shot_start_s": 25.275,
+  "shot_duration_s": 0.876,
+  "key_frame": 608,
+  "aspect": 1.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": "GWEN",
+    "text": "He's not."
+   },
+   {
+    "kind": "speech",
+    "speaker": "MILES",
+    "text": "Who are you?"
+   }
+  ]
+ },
+ {
+  "panel": 17,
+  "page": 2,
+  "tier": 3,
+  "shot_start_s": 26.151,
+  "shot_duration_s": 7.758,
+  "key_frame": 790,
+  "aspect": 1.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": "PAVITR",
+    "text": "Glad you asked, new guy."
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "I'm not a new guy."
+   },
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "My name is Pavitr Prabhakar, and for the past six months--"
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Six? And even he got a watch?"
+   }
+  ]
+ },
+ {
+  "panel": 18,
+  "page": 2,
+  "tier": 3,
+  "shot_start_s": 33.909,
+  "shot_duration_s": 3.42,
+  "key_frame": 822,
+  "aspect": 1.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Yeah, uh..."
+   },
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "Being Spider-Man is so easy."
+   }
+  ]
+ },
+ {
+  "panel": 19,
+  "page": 2,
+  "tier": 4,
+  "shot_start_s": 37.329,
+  "shot_duration_s": 8.508,
+  "key_frame": 1035,
+  "aspect": 2.55,
+  "lines": [
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "I wake up, skip the workout,"
+   },
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "because I'm naturally buff and I don't wanna get too big."
+   },
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "Do almost nothing with my amazing hair."
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "You don't use any product at all?"
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Just coconut oil, prayer, some genetics."
+   }
+  ]
+ },
+ {
+  "panel": 20,
+  "page": 2,
+  "tier": 5,
+  "shot_start_s": 45.837,
+  "shot_duration_s": 0.876,
+  "key_frame": 1101,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 21,
+  "page": 2,
+  "tier": 5,
+  "shot_start_s": 46.713,
+  "shot_duration_s": 1.043,
+  "key_frame": 1137,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 22,
+  "page": 2,
+  "tier": 5,
+  "shot_start_s": 47.756,
+  "shot_duration_s": 12.554,
+  "key_frame": 1295,
+  "aspect": 1.55,
+  "lines": [
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "Then I swing by school. Don't really have to try, but I do anyway."
+   },
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "Fight a few bad guys, feed a few street dogs,"
+   },
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "quick break for a cup of chai with my Maya Auntie--"
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "I love chai tea."
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "What did you just say?"
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "\"Chai tea\"?"
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "\"Chai\" means \"tea,\" bro. You're saying \"tea\" tea."
+   }
+  ]
+ },
+ {
+  "panel": 23,
+  "page": 3,
+  "tier": 1,
+  "shot_start_s": 60.31,
+  "shot_duration_s": 2.961,
+  "key_frame": 1508,
+  "aspect": 2.55,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Would I ask you for a \"coffee\" coffee with \"cream\" cream?"
+   },
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "I'm so sorry."
+   }
+  ]
+ },
+ {
+  "panel": 24,
+  "page": 3,
+  "tier": 2,
+  "shot_start_s": 63.272,
+  "shot_duration_s": 2.377,
+  "key_frame": 1534,
+  "aspect": 1.45,
+  "lines": [
+   {
+    "kind": "caption",
+    "speaker": "PAVITR",
+    "text": "Then I hang out with my girlfriend, Gayatri."
+   }
+  ]
+ },
+ {
+  "panel": 25,
+  "page": 3,
+  "tier": 2,
+  "shot_start_s": 65.649,
+  "shot_duration_s": 3.879,
+  "key_frame": 1620,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "caption",
+    "speaker": null,
+    "text": "She's an extremely classy teenager."
+   }
+  ]
+ },
+ {
+  "panel": 26,
+  "page": 3,
+  "tier": 3,
+  "shot_start_s": 69.528,
+  "shot_duration_s": 1.251,
+  "key_frame": 1670,
+  "aspect": 1.45,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Hey, girl. Tonight, I was thinking--"
+   }
+  ]
+ },
+ {
+  "panel": 27,
+  "page": 3,
+  "tier": 3,
+  "shot_start_s": 70.779,
+  "shot_duration_s": 1.46,
+  "key_frame": 1714,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Hello, Police Inspector Singh."
+   }
+  ]
+ },
+ {
+  "panel": 28,
+  "page": 3,
+  "tier": 4,
+  "shot_start_s": 72.239,
+  "shot_duration_s": 2.085,
+  "key_frame": 1756,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "This is your daughter. I do not know her."
+   }
+  ]
+ },
+ {
+  "panel": 29,
+  "page": 3,
+  "tier": 4,
+  "shot_start_s": 74.324,
+  "shot_duration_s": 1.293,
+  "key_frame": 1785,
+  "aspect": 1.45,
+  "lines": []
+ },
+ {
+  "panel": 30,
+  "page": 3,
+  "tier": 5,
+  "shot_start_s": 75.617,
+  "shot_duration_s": 1.501,
+  "key_frame": 1823,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "To top it off, I live in the best possible Spider-Man city, Mumbattan."
+   }
+  ]
+ },
+ {
+  "panel": 31,
+  "page": 3,
+  "tier": 5,
+  "shot_start_s": 77.119,
+  "shot_duration_s": 0.751,
+  "key_frame": 1854,
+  "aspect": 1.45,
+  "lines": []
+ },
+ {
+  "panel": 32,
+  "page": 4,
+  "tier": 1,
+  "shot_start_s": 77.869,
+  "shot_duration_s": 0.876,
+  "key_frame": 1869,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 33,
+  "page": 4,
+  "tier": 1,
+  "shot_start_s": 78.745,
+  "shot_duration_s": 0.792,
+  "key_frame": 1893,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 34,
+  "page": 4,
+  "tier": 1,
+  "shot_start_s": 79.538,
+  "shot_duration_s": 0.792,
+  "key_frame": 1923,
+  "aspect": 1.55,
+  "lines": []
+ },
+ {
+  "panel": 35,
+  "page": 4,
+  "tier": 2,
+  "shot_start_s": 80.33,
+  "shot_duration_s": 1.585,
+  "key_frame": 1930,
+  "aspect": 1.45,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Quick tour. This is where the traffic is, this is where the traffic is."
+   }
+  ]
+ },
+ {
+  "panel": 36,
+  "page": 4,
+  "tier": 2,
+  "shot_start_s": 81.915,
+  "shot_duration_s": 3.921,
+  "key_frame": 2028,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": null,
+    "text": "Traffic here too. This is where the British stole all of our stuff. Whoa!"
+   }
+  ]
+ },
+ {
+  "panel": 37,
+  "page": 4,
+  "tier": 3,
+  "shot_start_s": 85.836,
+  "shot_duration_s": 1.376,
+  "key_frame": 2061,
+  "aspect": 2.1,
+  "lines": []
+ },
+ {
+  "panel": 38,
+  "page": 4,
+  "tier": 3,
+  "shot_start_s": 87.212,
+  "shot_duration_s": 0.792,
+  "key_frame": 2107,
+  "aspect": 1.45,
+  "lines": []
+ },
+ {
+  "panel": 39,
+  "page": 4,
+  "tier": 4,
+  "shot_start_s": 88.005,
+  "shot_duration_s": 0.709,
+  "key_frame": 2111,
+  "aspect": 1.45,
+  "lines": []
+ },
+ {
+  "panel": 40,
+  "page": 4,
+  "tier": 4,
+  "shot_start_s": 88.714,
+  "shot_duration_s": 1.335,
+  "key_frame": 2155,
+  "aspect": 2.1,
+  "lines": [
+   {
+    "kind": "speech",
+    "speaker": "THE SPOT",
+    "text": "Hello, Spider-Man."
+   },
+   {
+    "kind": "speech",
+    "speaker": "GWEN",
+    "text": "Hi."
+   }
+  ]
+ }
+]
