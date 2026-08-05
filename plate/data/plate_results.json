@@ -1,0 +1,193 @@
+{
+ "source": {
+  "estimator_sweep": "estimator_gate.py, N=36 frames, locked camera, real film frame as background",
+  "gate": "plate_validate.py, 4 cases, 60 frames",
+  "survey": "survey.py, all 40 shots >= 12 frames",
+  "parallax": "probe_parallax.py, direct match across a 24-frame gap"
+ },
+ "estimator_sweep": {
+  "duty": [
+   0.25,
+   0.4,
+   0.55,
+   0.7,
+   0.85,
+   1.0
+  ],
+  "median": [
+   0.3,
+   38.3,
+   53.8,
+   69.3,
+   84.9,
+   100.0
+  ],
+  "shorth": [
+   20.2,
+   25.3,
+   43.3,
+   62.9,
+   81.6,
+   100.0
+  ],
+  "iterative": [
+   0.3,
+   38.3,
+   53.8,
+   69.3,
+   85.2,
+   100.0
+  ],
+  "median_psnr": [
+   99.0,
+   14.6,
+   12.9,
+   11.4,
+   10.3,
+   9.6
+  ]
+ },
+ "gate": [
+  {
+   "case": "camera moves + occluder travels",
+   "h_err": 0.363,
+   "drift": 0.429,
+   "left": 0.0,
+   "expect": "erased",
+   "verdict": "PASS"
+  },
+  {
+   "case": "camera moves + occluder static",
+   "h_err": 0.405,
+   "drift": 0.482,
+   "left": 64.3,
+   "expect": "survives",
+   "verdict": "fails as it must"
+  },
+  {
+   "case": "camera locked + occluder travels",
+   "h_err": 0.021,
+   "drift": 0.046,
+   "left": 0.0,
+   "expect": "erased",
+   "verdict": "PASS"
+  },
+  {
+   "case": "camera locked + occluder static",
+   "h_err": 0.119,
+   "drift": 0.266,
+   "left": 63.9,
+   "expect": "survives",
+   "verdict": "fails as it must"
+  }
+ ],
+ "parallax": [
+  {
+   "shot": 19,
+   "note": "locked camera",
+   "inl_pct": 98.8,
+   "rms_in": 0.11,
+   "far_pct": 1.0
+  },
+  {
+   "shot": 25,
+   "note": "street, near-locked",
+   "inl_pct": 87.5,
+   "rms_in": 0.32,
+   "far_pct": 5.4
+  },
+  {
+   "shot": 22,
+   "note": "locked camera",
+   "inl_pct": 78.5,
+   "rms_in": 0.6,
+   "far_pct": 7.3
+  },
+  {
+   "shot": 1,
+   "note": "flight toward camera",
+   "inl_pct": 18.8,
+   "rms_in": 0.47,
+   "far_pct": 81.2
+  },
+  {
+   "shot": 28,
+   "note": "crane down (match collapsed at this gap)",
+   "inl_pct": 27.3,
+   "rms_in": 153.26,
+   "far_pct": 100.0
+  }
+ ],
+ "plates": [
+  {
+   "shot": 31,
+   "frames": 14,
+   "canvas": [
+    1282,
+    536
+   ],
+   "rms": 0.06,
+   "gain": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "shot": 23,
+   "frames": 64,
+   "canvas": [
+    1280,
+    534
+   ],
+   "rms": 0.321,
+   "gain": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "shot": 28,
+   "frames": 46,
+   "canvas": [
+    1750,
+    1274
+   ],
+   "rms": 0.574,
+   "gain": [
+    1.37,
+    2.39
+   ]
+  },
+  {
+   "shot": 16,
+   "frames": 17,
+   "canvas": [
+    1610,
+    764
+   ],
+   "rms": 0.501,
+   "gain": [
+    1.26,
+    1.43
+   ]
+  },
+  {
+   "shot": 1,
+   "frames": 54,
+   "canvas": [
+    5602,
+    1031
+   ],
+   "rms": 0.657,
+   "gain": [
+    4.38,
+    1.93
+   ]
+  }
+ ],
+ "pool": {
+  "ref": 31,
+  "shots_sharing_setup": 0,
+  "note": "no shot in the clip reached 40 inliers against shot 31; every setup is unique"
+ }
+}

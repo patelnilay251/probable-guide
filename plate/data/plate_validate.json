@@ -1,0 +1,38 @@
+[
+ {
+  "case": "camera moves + occluder travels",
+  "h_err": 0.363,
+  "drift": 0.429,
+  "left": 0.0,
+  "psnr": 46.0,
+  "expect": "erased",
+  "verdict": "PASS"
+ },
+ {
+  "case": "camera moves + occluder static",
+  "h_err": 0.405,
+  "drift": 0.482,
+  "left": 64.3,
+  "psnr": 12.47,
+  "expect": "survives",
+  "verdict": "PASS (fails as it must)"
+ },
+ {
+  "case": "camera locked + occluder travels",
+  "h_err": 0.021,
+  "drift": 0.046,
+  "left": 0.0,
+  "psnr": 67.57,
+  "expect": "erased",
+  "verdict": "PASS"
+ },
+ {
+  "case": "camera locked + occluder static",
+  "h_err": 0.119,
+  "drift": 0.266,
+  "left": 63.9,
+  "psnr": 12.53,
+  "expect": "survives",
+  "verdict": "PASS (fails as it must)"
+ }
+]
